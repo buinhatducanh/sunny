@@ -10,9 +10,6 @@ build/
 .expo/
 web-build/
 *.log
-.env
-.env.local
-.env.production
 .DS_Store
 *.keystore
 *.jks
@@ -22,3 +19,4 @@ ios/Pods/
 ios/build/
 *.iml
 node_modules
+config.bat
